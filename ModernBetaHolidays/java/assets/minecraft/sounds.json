@@ -171,10 +171,10 @@
   "block.grass.fall": {
     "replace": true,
     "sounds": [
-      "dig/grass1",
-      "dig/grass2",
-      "dig/grass3",
-      "dig/grass4"
+      "step/snow1",
+      "step/snow2",
+      "step/snow3",
+      "step/snow4"
     ]
   },
   "block.grass.hit": {
@@ -199,10 +199,10 @@
   "block.grass.step": {
     "replace": true,
     "sounds": [
-      "dig/grass1",
-      "dig/grass2",
-      "dig/grass3",
-      "dig/grass4"
+      "step/snow1",
+      "step/snow2",
+      "step/snow3",
+      "step/snow4"
     ],
     "subtitle": "subtitles.block.generic.footsteps"
   },
@@ -351,6 +351,16 @@
       "dig/gravel4"
     ],
     "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.crop.break": {
+    "replace": true,
+    "sounds": [
+      "dig/grass1",
+      "dig/grass2",
+      "dig/grass3",
+      "dig/grass4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
   },
   "block.growing_plant.crop": {
     "replace": true,
@@ -956,7 +966,7 @@
       {
         "name": "random/click",
         "pitch": 0.6,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.button.click"
@@ -967,7 +977,7 @@
       {
         "name": "random/click",
         "pitch": 0.5,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.pressure_plate.click"
@@ -978,7 +988,7 @@
       {
         "name": "random/click",
         "pitch": 0.6,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.pressure_plate.click"
@@ -1116,7 +1126,7 @@
       {
         "name": "random/click",
         "pitch": 0.5,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.button.click"
@@ -1127,7 +1137,7 @@
       {
         "name": "random/click",
         "pitch": 0.6,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.button.click"
@@ -1154,7 +1164,7 @@
       {
         "name": "random/click",
         "pitch": 0.5,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.pressure_plate.click"
@@ -1165,7 +1175,7 @@
       {
         "name": "random/click",
         "pitch": 0.6,
-        "volume": 0.3
+        "volume": 1.0
       }
     ],
     "subtitle": "subtitles.block.pressure_plate.click"
